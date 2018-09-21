@@ -1,0 +1,1 @@
+n,mnm,n,mnm,nm,nnmnmnm,nm,nm,n,mnmnm,n,mnm,n,mn,mn,n,m,nnn
